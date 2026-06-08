@@ -1,0 +1,53 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:yellow;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    font-family:Arial, sans-serif;
+}
+
+.contenedor{
+    width:700px;
+    padding:30px;
+    border:6px solid skyblue;
+    text-align:center;
+}
+
+h1{
+    color:skyblue;
+    margin-bottom:30px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:20px;
+}
+
+input{
+    width:400px;
+    padding:12px;
+    border:5px solid purple;
+    font-size:18px;
+}
+
+button{
+    padding:15px 30px;
+    background:lightgray;
+    font-size:22px;
+    cursor:pointer;
+}
+
+#mensaje{
+    margin-top:20px;
+    font-size:22px;
+    font-weight:bold;
+}

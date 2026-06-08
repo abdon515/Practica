@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Conversor de Bases</title>
+    <link rel="stylesheet" href="../css/pagina4.css">
+</head>
+<body>
+
+<div class="contenedor">
+
+    <h1>CONVERSOR DE BASES</h1>
+
+    <div class="fila">
+        <label>BASE ORIGEN:</label>
+        <input type="number" id="baseOrigen" min="2" max="36">
+    </div>
+
+    <div class="fila">
+        <label>NÚMERO:</label>
+        <input type="text" id="numero">
+    </div>
+
+    <div class="fila">
+        <label>BASE DESTINO:</label>
+        <input type="number" id="baseDestino" min="2" max="36">
+    </div>
+
+    <div class="resultado-area">
+        <button onclick="convertir()">CALC</button>
+
+        <div id="resultado"></div>
+    </div>
+
+</div>
+
+<script src="../js/pagina4.js"></script>
+
+</body>
+</html>
